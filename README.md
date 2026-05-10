@@ -1,6 +1,5 @@
 <div align="center">
 
-<!-- 動きのあるタイピングアニメーション -->
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=FF69B4&center=true&vCenter=true&width=800&lines=Hi+there!+I'm+smurayam+%E2%9C%A8;Infrastructure+Engineer;42+Tokyo+Student;I+love+Linux+and+the+CLI+%E2%9D%A4%EF%B8%8F" alt="Typing SVG" />
 
 <br/>
@@ -17,12 +16,11 @@
 
 ### 💖 Tech Stack 💚
 
-<!-- ピンクとグリーンを基調とした技術スタックバッジ -->
 <p align="center">
   <img src="https://img.shields.io/badge/Linux-FF69B4?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
   <img src="https://img.shields.io/badge/C-2EA043?style=for-the-badge&logo=c&logoColor=white" alt="C" />
   <img src="https://img.shields.io/badge/Bash-FF69B4?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/Zsh-2EA043?style=for-the-badge&logo=mac-os&logoColor=white" alt="Zsh" />
+  <img src="https://img.shields.io/badge/Zsh-2EA043?style=for-the-badge&logo=mac-os&logoColor=white" alt="Zsh" /><!-- GitHubの統計グラフ（ピンクメイン、グリーンアクセント） -->
   <img src="https://img.shields.io/badge/Git-FF69B4?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Java-2EA043?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Datadog-FF69B4?style=for-the-badge&logo=datadog&logoColor=white" alt="Datadog" />
@@ -33,7 +31,6 @@
 
 ### 📊 GitHub Stats
 
-<!-- GitHubの統計グラフ（ピンクメイン、グリーンアクセント） -->
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=smurayam&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF69B4&icon_color=2EA043&text_color=FFB6C1" height="190" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=smurayam&layout=compact&hide_border=true&bg_color=0D1117&title_color=2EA043&text_color=FFB6C1" height="190" alt="Top Languages" />
